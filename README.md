@@ -6,6 +6,10 @@ A Python web scraper that collects current remote programming job listings from 
 
 Built by Zach Harris as the final capstone project for a structured Python backend development curriculum (Week 12: Final Capstone & Portfolio Launch).
 
+## 🎥 Walkthrough
+
+Watch the capstone walkthrough on Loom: [Week 12 Capstone, RemoteOK Job Scraper](https://www.loom.com/share/55852eae68444250831d6dd8e6765243) (4:32) — a live run collecting 50 records, the CSV output in Google Sheets, a walk through the code, and the placeholder-row problem that led to fetching RemoteOK's AJAX endpoint.
+
 ## What It Does
 
 Running the script:
